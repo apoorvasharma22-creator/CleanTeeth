@@ -4,5 +4,7 @@
     <Project Path="CleanTeeth.Domain/CleanTeeth.Domain.csproj" />
   </Folder>
   <Folder Name="/Infrastructure/" />
-  <Folder Name="/Tests/" />
+  <Folder Name="/Tests/">
+    <Project Path="CleanTeeth.Tests/CleanTeeth.Tests.csproj" />
+  </Folder>
 </Solution>

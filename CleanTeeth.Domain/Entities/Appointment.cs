@@ -26,7 +26,7 @@ namespace CleanTeeth.Domain.Entities
             {
                 throw new BusinessRuleException("The start time cannot be in the past.");
             }
-            PatientId = PatientId;
+            PatientId = pathientId;
             DentistId = dentistId;
             DentalOfficeId = dentalOfficeId;
             TimeInterval = timeInterval;
